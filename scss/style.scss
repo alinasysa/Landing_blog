@@ -1,0 +1,86 @@
+$brand-color: #703412;
+$color-secondary: rgba(255, 255, 255, 1);
+
+@mixin link-style {
+  text-decoration: none;
+  color: $brand-color;
+  padding-left: 30px;
+}
+@mixin upper-transform {
+  text-transform: uppercase;
+  font-size: 11px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: "Roboto", sans-serif;
+}
+.site-header {
+  padding: 20px;
+  color: $brand-color;
+}
+
+.nav {
+  text-align: center;
+  margin-bottom: 120px;
+
+  &__link {
+    @include link-style;
+  }
+}
+.caption {
+  max-width: 850px;
+  &__span {
+    @include upper-transform;
+  }
+  &__title {
+    font-size: 80px;
+    font-weight: 100;
+    margin-top: 25px;
+  }
+}
+.site-main {
+  margin-bottom: 50px;
+  &__text {
+    font-size: 32px;
+    line-height: 41.6px;
+    max-width: 570px;
+    padding: 30px;
+    color: $brand-color;
+  }
+
+  &__brands {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .brands-subtiile {
+    margin: 0 30px;
+
+    &__link {
+      @include link-style;
+    }
+    &__desc {
+      @include upper-transform;
+    }
+  }
+}
+
+.footer {
+  background-color: rgba(8, 73, 53, 1);
+  color: $color-secondary;
+  padding: 50px 40px;
+}
+.footer-inner {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 50px;
+}
+.footer-info {
+  &__link {
+    display: block;
+    text-decoration: none;
+    color: white;
+  }
+}
